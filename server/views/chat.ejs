@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Advanced Chat</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <h2>Real-Time Chat (EJS + WebSocket)</h2>
+
+    <div id="chat"></div>
+
+    <input id="username" placeholder="Enter name" />
+    <input id="room" placeholder="Room name" />
+    <button onclick="joinChat()">Join</button>
+
+    <br /><br />
+
+    <input id="msg" placeholder="Message..." oninput="typing()" />
+    <button onclick="sendMsg()">Send</button>
+
+    <p id="typing"></p>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="/client.js"></script>
+  </body>
+</html>
